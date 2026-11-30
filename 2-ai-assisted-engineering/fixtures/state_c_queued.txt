@@ -1,0 +1,3 @@
+HTTP 200
+
+<Response><Status>QUEUED</Status><Message>Your submission is queued for processing</Message></Response>

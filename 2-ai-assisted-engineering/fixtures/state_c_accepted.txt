@@ -1,0 +1,3 @@
+HTTP 200
+
+<Response><Status>ACCEPTED</Status><ConfirmationId>C-2026-0031877</ConfirmationId></Response>
