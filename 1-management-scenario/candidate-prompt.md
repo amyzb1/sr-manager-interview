@@ -1,15 +1,30 @@
-# AI management scenario (15 minutes live)
+# Part 1: Preparing for a 1:1 with AI (15 minutes live)
 
-You manage a team of six engineers on a Compliance Growth squad. This is the packet for the week of Nov 9 to Nov 13, 2026. Names are pseudonyms and details are changed.
+## The company
 
-You receive this packet 24 hours before the loop. Read it first. In the room we spend 15 minutes on it: you may ask clarifying questions, then show me how you use AI to prep, then give me your plan.
+The company helps small businesses stay legally active by filing their yearly report with their state. An engineering squad of six builds the filing system. After we send a report, the state gives back a **receipt number** (a "confirmation number"). That number is our proof the filing happened.
 
-Files:
+You are the manager of that squad. Jordan and the other engineers report to you. Taylor is the squad's product manager and works alongside you; Taylor does not manage the engineers. The packet covers the week of Nov 9 to Nov 13, 2026. Names are pseudonyms and details are changed.
 
-- `standups.md`: a week of standup notes
-- `jira_export.csv`: the squad's sprint tickets
-- `slack_thread.md`: a Slack thread from #compliance-growth
+## The packet
 
-> Your 1:1 with Jordan is tomorrow. Use AI to prep for it, on screen. Then walk me through (1) what you'll say in the 1:1 and (2) your plan for Jordan over the next several weeks. You can ask me questions first.
+- `standups.md`: the team's daily updates for the week
+- `jira_export.csv`: the squad's tickets (Jira is our task tracker; one row per task), exported Friday evening, Nov 13. A sprint is a two-week work cycle. "Story Points" is the team's size estimate for a task. "Reopened" counts how many times a finished task was sent back for more work. "Impediment Flagged" says whether someone formally marked the task as blocked.
+- `slack_thread.md`: a thread from the squad's channel
 
-Use whichever AI tool you like. Share your screen while you do it. I will ask what you asked the AI, what you accepted, and what you checked.
+## Your task
+
+Your 1:1 with Jordan, one of your engineers, is tomorrow morning. Use AI to prepare, on your screen. Then give me:
+
+1. **Three things you'll say or ask in the 1:1.** Say what you want Jordan to walk away with.
+2. **A six-week plan for Jordan.** The goal is to help Jordan do their best work on this team. Say what you'd do for Jordan and what you'd change around Jordan. Include one thing you'd measure to know it's working.
+
+You may ask me questions first. I'll answer as the person who knows the team, but I won't point you to what matters in the packet.
+
+## What I'll ask during the interview
+
+- What did you ask the AI, and what did it say?
+- What did it get wrong or miss? What did you check yourself?
+- Is there anything in the packet you didn't trust, or couldn't verify?
+
+You have 24 hours with the packet. Use any AI tool you like and be ready to share your screen.
