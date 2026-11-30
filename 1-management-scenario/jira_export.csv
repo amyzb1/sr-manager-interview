@@ -1,31 +1,31 @@
 Key,Summary,Type,Priority,Status,Assignee,Reporter,Sprint,Story Points,Created,Started,Resolved,Reopened,Comments,Impediment Flagged
-CMP-4821,Require state confirmation number before marking filing Submitted,Story,Highest,Done,Jordan R.,Taylor (PM),S23,5,2026-11-02 09:10,2026-11-05 10:00,2026-11-13 15:20,0,14,No
-CMP-4826,Add alert for filings with no confirmation after 24 hours,Story,High,To Do,Jordan R.,Taylor (PM),S23,3,2026-11-02 09:12,,,0,1,No
-CMP-4799,Fix date format in state B request,Bug,Medium,Done,Jordan R.,Priya N.,S23,2,2026-10-29 14:00,2026-11-04 09:30,2026-11-09 11:45,0,3,No
-CMP-4803,Update adapter runbook for new states,Task,Low,Done,Jordan R.,Jordan R.,S23,1,2026-11-02 09:15,2026-11-12 10:00,2026-11-12 14:30,0,0,No
-CMP-4788,Show Pending confirmation status in dashboard,Story,Medium,In Progress,Jordan R.,Taylor (PM),S22,3,2026-10-14 10:00,2026-10-26 09:00,,1,9,No
-CMP-4776,Retry policy for State B timeouts,Story,High,Done,Jordan R.,Taylor (PM),S22,5,2026-10-14 10:05,2026-10-19 09:30,2026-10-29 16:10,0,7,No
-CMP-4781,Fix duplicate submission on double click,Bug,High,Done,Jordan R.,Support,S22,2,2026-10-16 11:00,2026-10-20 09:00,2026-10-21 17:05,0,4,No
-CMP-4784,Add logging to State C adapter,Task,Medium,Done,Jordan R.,Priya N.,S22,2,2026-10-16 11:20,2026-10-23 09:00,2026-10-27 12:00,0,2,No
-PLAT-2230,Refresh expired State A sandbox credentials,Task,High,Done,Ravi (Platform),Jordan R.,S23,,2026-11-10 10:12,2026-11-12 09:00,2026-11-12 16:40,0,5,No
-CMP-4818,Replay fixtures and helper for adapter tests,Task,Medium,Done,Jordan R.,Jordan R.,S23,,2026-11-10 22:05,2026-11-10 22:05,2026-11-11 00:30,0,0,No
-CMP-4819,State C queued response handling,Story,High,Done,Priya N.,Taylor (PM),S23,5,2026-11-02 09:20,2026-11-03 09:00,2026-11-10 16:00,0,8,No
-CMP-4822,Reconcile job for unconfirmed filings,Story,High,Done,Priya N.,Taylor (PM),S23,5,2026-11-02 09:22,2026-11-09 09:00,2026-11-13 17:10,0,6,No
-CMP-4825,Add contract tests for State B,Task,Medium,Done,Priya N.,Priya N.,S23,3,2026-11-02 09:25,2026-11-04 09:00,2026-11-06 15:00,0,2,No
-CMP-4770,Cleanup deprecated State A endpoints,Task,Low,Done,Priya N.,Priya N.,S22,3,2026-10-12 10:00,2026-10-20 09:00,2026-10-23 14:00,0,1,No
-CMP-4778,Customer-facing filing receipt PDF,Story,Medium,Done,Priya N.,Taylor (PM),S22,5,2026-10-14 10:10,2026-10-19 09:00,2026-10-28 16:00,0,5,No
-CMP-4812,Fix duplicated reminder emails,Bug,Medium,Done,Marcus T.,Support,S23,3,2026-11-05 09:00,2026-11-06 09:00,2026-11-06 17:00,0,3,No
-CMP-4814,Migrate reminder scheduler to new queue,Story,High,Done,Marcus T.,Taylor (PM),S23,5,2026-11-02 09:30,2026-11-03 09:00,2026-11-09 12:00,0,6,No
-CMP-4815,Weekend roll-forward allowlist per state,Story,High,In Progress,Marcus T.,Taylor (PM),S23,3,2026-11-02 09:32,2026-11-09 14:00,,0,4,Yes
-CMP-4774,Reminder timing by time zone,Story,Medium,Done,Marcus T.,Taylor (PM),S22,5,2026-10-14 10:15,2026-10-19 09:00,2026-10-27 15:00,0,4,No
-CMP-4790,Weekend roll-forward for due dates,Story,Medium,Done,Dana K.,Taylor (PM),S22,5,2026-10-14 10:20,2026-10-19 09:00,2026-10-30 16:30,0,10,No
-CMP-4823,Checkout copy variants for Compliance Guard,Story,Medium,Done,Dana K.,Taylor (PM),S23,3,2026-11-02 09:35,2026-11-03 09:00,2026-11-06 13:00,0,3,No
-CMP-4824,Consent-independent experiment bucketing,Story,High,Done,Dana K.,Taylor (PM),S23,5,2026-11-02 09:40,2026-11-09 09:00,2026-11-12 15:30,0,7,No
-CMP-4787,Experiment readout dashboard,Story,Medium,Done,Dana K.,Taylor (PM),S22,5,2026-10-14 10:25,2026-10-19 09:00,2026-10-29 15:00,0,6,No
-CMP-4827,Paid channel attribution fix,Bug,High,Done,Sam O.,Taylor (PM),S23,3,2026-11-04 09:00,2026-11-04 10:00,2026-11-09 17:00,0,5,No
-CMP-4828,Formation checkout speed pass,Task,Medium,Done,Sam O.,Sam O.,S23,3,2026-11-02 09:45,2026-11-03 09:00,2026-11-11 11:00,0,2,No
-CMP-4785,Funnel report for add-on attach rate,Story,Medium,Done,Sam O.,Taylor (PM),S22,5,2026-10-14 10:30,2026-10-19 09:00,2026-10-28 14:00,0,4,No
-CMP-4829,Registered agent mail queue metrics,Story,Medium,Done,Lee V.,Taylor (PM),S23,5,2026-11-02 09:50,2026-11-03 09:00,2026-11-12 16:00,0,5,No
-CMP-4830,OCR vendor rate limit handling,Story,High,Done,Lee V.,Taylor (PM),S23,5,2026-11-02 09:52,2026-11-10 09:00,2026-11-12 16:45,0,6,No
-CMP-4789,Mail scan notification emails,Story,Medium,Done,Lee V.,Taylor (PM),S22,5,2026-10-14 10:35,2026-10-19 09:00,2026-10-30 12:00,0,3,No
-CMP-4791,Scan storage lifecycle policy,Task,Low,In Progress,Lee V.,Lee V.,S22,3,2026-10-15 09:00,2026-10-26 09:00,,0,2,No
+CMP-4821,Don't mark a filing 'Submitted' until the state gives us a receipt number,Story,Highest,Done,Jordan R.,Taylor (PM),Sprint 23,5,2026-11-02 09:10,2026-11-05 10:00,2026-11-13 15:20,0,14,No
+CMP-4826,Alert us when a filing still has no receipt number after 24 hours,Story,High,To Do,Jordan R.,Taylor (PM),Sprint 23,3,2026-11-02 09:12,,,0,1,No
+CMP-4799,Fix date format in State B requests,Bug,Medium,Done,Jordan R.,Priya N.,Sprint 23,2,2026-10-29 14:00,2026-11-04 09:30,2026-11-09 11:45,0,3,No
+CMP-4803,Update the team guide for adding new states,Task,Low,Done,Jordan R.,Jordan R.,Sprint 23,1,2026-11-02 09:15,2026-11-12 10:00,2026-11-12 14:30,0,0,No
+CMP-4788,Show a 'Waiting for receipt' status on the dashboard,Story,Medium,In Progress,Jordan R.,Taylor (PM),Sprint 22,3,2026-10-14 10:00,2026-10-26 09:00,,1,9,No
+CMP-4776,Retry State B requests that time out,Story,High,Done,Jordan R.,Taylor (PM),Sprint 22,5,2026-10-14 10:05,2026-10-19 09:30,2026-10-29 16:10,0,7,No
+CMP-4781,Fix duplicate filing when a customer double-clicks Submit,Bug,High,Done,Jordan R.,Support,Sprint 22,2,2026-10-16 11:00,2026-10-20 09:00,2026-10-21 17:05,0,4,No
+CMP-4784,Add logging to the State C connection,Task,Medium,Done,Jordan R.,Priya N.,Sprint 22,2,2026-10-16 11:20,2026-10-23 09:00,2026-10-27 12:00,0,2,No
+PLAT-2230,Renew expired State A test-environment login,Task,High,Done,Ravi (Platform),Jordan R.,Sprint 23,,2026-11-10 10:12,2026-11-12 09:00,2026-11-12 16:40,0,5,No
+CMP-4818,Save sample state replies so tests can reuse them,Task,Medium,Done,Jordan R.,Jordan R.,Sprint 23,,2026-11-10 22:05,2026-11-10 22:05,2026-11-11 00:30,0,0,No
+CMP-4819,"Handle State C 'received, still processing' replies",Story,High,Done,Priya N.,Taylor (PM),Sprint 23,5,2026-11-02 09:20,2026-11-03 09:00,2026-11-10 16:00,0,8,No
+CMP-4822,Daily check that finds filings with no receipt number,Story,High,Done,Priya N.,Taylor (PM),Sprint 23,5,2026-11-02 09:22,2026-11-09 09:00,2026-11-13 17:10,0,6,No
+CMP-4825,Add tests that check State B replies look the way we expect,Task,Medium,Done,Priya N.,Priya N.,Sprint 23,3,2026-11-02 09:25,2026-11-04 09:00,2026-11-06 15:00,0,2,No
+CMP-4770,Remove old State A web addresses we no longer use,Task,Low,Done,Priya N.,Priya N.,Sprint 22,3,2026-10-12 10:00,2026-10-20 09:00,2026-10-23 14:00,0,1,No
+CMP-4778,Customer-facing filing receipt PDF,Story,Medium,Done,Priya N.,Taylor (PM),Sprint 22,5,2026-10-14 10:10,2026-10-19 09:00,2026-10-28 16:00,0,5,No
+CMP-4812,Fix duplicate reminder emails,Bug,Medium,Done,Marcus T.,Support,Sprint 23,3,2026-11-05 09:00,2026-11-06 09:00,2026-11-06 17:00,0,3,No
+CMP-4814,Move deadline reminders to the new job system,Story,High,Done,Marcus T.,Taylor (PM),Sprint 23,5,2026-11-02 09:30,2026-11-03 09:00,2026-11-09 12:00,0,6,No
+CMP-4815,List which states move a weekend deadline to Monday,Story,High,In Progress,Marcus T.,Taylor (PM),Sprint 23,3,2026-11-02 09:32,2026-11-09 14:00,,0,4,Yes
+CMP-4774,Send reminders at the right time for each time zone,Story,Medium,Done,Marcus T.,Taylor (PM),Sprint 22,5,2026-10-14 10:15,2026-10-19 09:00,2026-10-27 15:00,0,4,No
+CMP-4790,Move weekend due dates to Monday,Story,Medium,Done,Dana K.,Taylor (PM),Sprint 22,5,2026-10-14 10:20,2026-10-19 09:00,2026-10-30 16:30,0,10,No
+CMP-4823,New checkout wording options,Story,Medium,Done,Dana K.,Taylor (PM),Sprint 23,3,2026-11-02 09:35,2026-11-03 09:00,2026-11-06 13:00,0,3,No
+CMP-4824,Split customers into experiment groups without relying on cookie consent,Story,High,Done,Dana K.,Taylor (PM),Sprint 23,5,2026-11-02 09:40,2026-11-09 09:00,2026-11-12 15:30,0,7,No
+CMP-4787,Dashboard showing experiment results,Story,Medium,Done,Dana K.,Taylor (PM),Sprint 22,5,2026-10-14 10:25,2026-10-19 09:00,2026-10-29 15:00,0,6,No
+CMP-4827,Fix how we credit paid ads for sign-ups,Bug,High,Done,Sam O.,Taylor (PM),Sprint 23,3,2026-11-04 09:00,2026-11-04 10:00,2026-11-09 17:00,0,5,No
+CMP-4828,Make business-formation checkout load faster,Task,Medium,Done,Sam O.,Sam O.,Sprint 23,3,2026-11-02 09:45,2026-11-03 09:00,2026-11-11 11:00,0,2,No
+CMP-4785,Report on how often customers add extras at checkout,Story,Medium,Done,Sam O.,Taylor (PM),Sprint 22,5,2026-10-14 10:30,2026-10-19 09:00,2026-10-28 14:00,0,4,No
+CMP-4829,Metrics for the incoming-mail queue,Story,Medium,Done,Lee V.,Taylor (PM),Sprint 23,5,2026-11-02 09:50,2026-11-03 09:00,2026-11-12 16:00,0,5,No
+CMP-4830,Slow document-scanning requests to stay under vendor limit,Story,High,Done,Lee V.,Taylor (PM),Sprint 23,5,2026-11-02 09:52,2026-11-10 09:00,2026-11-12 16:45,0,6,No
+CMP-4789,Emails telling customers a mail scan arrived,Story,Medium,Done,Lee V.,Taylor (PM),Sprint 22,5,2026-10-14 10:35,2026-10-19 09:00,2026-10-30 12:00,0,3,No
+CMP-4791,Rules for how long scanned documents are stored,Task,Low,In Progress,Lee V.,Lee V.,Sprint 22,3,2026-10-15 09:00,2026-10-26 09:00,,0,2,No
