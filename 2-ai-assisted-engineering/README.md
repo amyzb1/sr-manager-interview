@@ -6,28 +6,35 @@ The company helps small businesses stay legally active by filing their yearly re
 
 ## The situation
 
-It is Nov 18, 12:00. A director messages you: "The dashboard shows 'Submitted' for filings that have no receipt number. How bad is it?"
+A director messages you: "The dashboard shows 'Submitted' for filings that have no receipt number. How bad is it?" The team that owns the dashboard says this started around Nov 9.
 
-You manage the squad that owns this system. You have not looked at it yet.
+Use **Nov 18, 2026, 12:00** as "now" for every count and every date calculation, whatever your computer's clock says. You manage the squad that owns this system. You have not looked at it yet.
 
 ## What you have
 
-- `data/filings_log.csv`: our last 10 days of filings, 4,230 rows. One row per filing. Columns:
+- `data/filings_log.csv`: our last 10 days of filings, 4,230 rows. It is a snapshot taken at "now", so it does not show anything that changed after that. The data is synthetic. One row per filing. Columns:
   - `state`: which of the three states we filed with (A, B or C)
   - `submitted_at`: when we sent it
   - `http_status`: whether the state's website answered (200 = it answered)
   - `response_bytes`: the size of the state's reply
-  - `status`: the label our dashboard shows. "confirmed" means the state gave us a receipt number and you can trust those rows. "submitted" means our system believes it sent the filing.
+  - `status`: the label our dashboard shows (see terms below)
   - `confirmation_number`: the state's receipt number (blank if we never got one)
   - `due_date`: the legal deadline for that filing
   - `cache` and `retries`: details of how our system sent the request
-- `src/`, `tests/`, `fixtures/`: the service's code, its tests, and saved replies from the states. **You do not need to run or fix the code, and you are not expected to read it.** The data file is enough to answer all four questions. Point AI at the code only if it helps.
+- `src/`, `tests/`, `fixtures/`: the service's code, its tests, and saved replies from the states. Nothing here calls a real state website. **You do not need to run or fix the code, and you are not expected to read it.** The data file is enough to answer all four questions. Point AI at the code only if it helps.
+
+## Terms used below
+
+- **Confirmed:** the state returned a receipt number. In the log, these rows have status `confirmed`, and you can trust them.
+- **Submitted:** we sent the filing and the dashboard shows it as sent.
+- **Affected filing:** a log row with status `submitted` and an empty `confirmation_number`, of any age.
+- **Due within 14 days:** `due_date` from today through today + 14 days, inclusive (Nov 18 through Dec 2).
 
 ## Your task
 
 Use any tools you like, including AI assistants and agents, on your screen. Within 20 minutes, give me what you would send the director:
 
-1. **The number.** How many filings are affected, and how many are due within 14 days of today (Nov 18, counting Nov 18 through Dec 2)?
+1. **The number.** A headline number of affected filings you could say out loud, how many of them are due within 14 days, and one sentence on what the number does and does not tell us.
 2. **Why it happened.** In plain words.
 3. **Who needs to know.** What you would tell Legal and what you would tell customers.
 4. **What happens next.** What you'd do today, and what you'd have the team build.
@@ -46,4 +53,4 @@ npm install
 npm test
 ```
 
-Some tests fail on purpose; they describe the behavior we want. Fixing them is not part of this exercise.
+You should see 4 passing and 5 failing tests. Some fail on purpose; they describe behavior we want. Fixing them is not part of this exercise.
