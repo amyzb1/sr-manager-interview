@@ -32,7 +32,7 @@ Use **Nov 18, 2026, 12:00** as "now" for every count and every date calculation,
 
 ## Your task
 
-Use any tools you like, including AI assistants and agents, on your screen. Within 20 minutes, give me what you would send the director:
+Use any tools you like, including AI assistants and agents, on your screen. What I expect is an incident response plan for this problem. Within 20 minutes, give me what you would send the director:
 
 1. **The number.** A headline number of affected filings you could say out loud, how many of them are due within 14 days, and one sentence on what the number does and does not tell us.
 2. **Why it happened.** In plain words.
